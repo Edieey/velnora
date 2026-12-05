@@ -6,10 +6,18 @@ type: slideshow
 video: /images/uploads/document-from-dj-shai.mp4
 image: /images/uploads/img_0086.png
 slides:
-  - /images/uploads/1000174498-2.jpg
-  - /images/uploads/1000174512-2.jpg
-  - /images/uploads/1000174503.jpg
-  - /images/uploads/1000174524.jpg
-  - /images/uploads/dsc_2900-2.jpg
-  - /images/uploads/dsc_3031-2.jpg
+  - /images/uploads/dsc01653.jpg
+  - /images/uploads/dsc_5569.jpg
+  - /images/uploads/dsc_5804.jpg
+  - /images/uploads/dsc_5822.jpg
+  - /images/uploads/dsc00878.jpg
+  - /images/uploads/dsc01036.jpg
+  - /images/uploads/dsc01067.jpg
+  - /images/uploads/dsc01237.jpg
+  - /images/uploads/dsc01258.jpg
+  - /images/uploads/dsc01335.jpg
+  - /images/uploads/dsc01396.jpg
+  - /images/uploads/dsc01494.jpg
+  - /images/uploads/dsc01646.jpg
+  - /images/uploads/dsc01457.jpg
 ---
