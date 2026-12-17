@@ -20,4 +20,5 @@ slides:
   - /images/uploads/dsc01494.jpg
   - /images/uploads/dsc01646.jpg
   - /images/uploads/dsc01457.jpg
+  - /images/uploads/whatsapp-image-2026-12-15-at-21.58.29.jpeg
 ---
