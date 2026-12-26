@@ -6,7 +6,7 @@ type: slideshow
 video: /images/uploads/document-from-dj-shai.mp4
 image: /images/uploads/img_0086.png
 slides:
-  - /images/uploads/dsc01653.jpg
+  - /images/uploads/39064.jpg
   - /images/uploads/dsc_5569.jpg
   - /images/uploads/dsc_5804.jpg
   - /images/uploads/dsc_5822.jpg
