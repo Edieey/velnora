@@ -119,8 +119,21 @@ collections:
 
     fields:
       - { label: "Artist Name", name: "title", widget: "string" }
-      - { label: "Genre", name: "genre", widget: "string" }
       - { label: "Artist Image", name: "image", widget: "image" }
+      - label: "Music Genres"
+        name: "genre"
+        widget: "list"
+        field: { label: "Genre", name: "genre", widget: "string" }
+      - { label: "Instagram URL", name: "instagram", widget: "string" }
+      - { label: "Artist Website", name: "website", widget: "string", required: false }
+      - { label: "Short Biography", name: "short_bio", widget: "text", required: false }
+      - { label: "Full Biography", name: "full_bio", widget: "markdown", required: false }
+      - { label: "SoundCloud", name: "soundcloud", widget: "string", required: false }
+      - { label: "Mixcloud", name: "mixcloud", widget: "string", required: false }
+      - { label: "Spotify", name: "spotify", widget: "string", required: false }
+      - { label: "YouTube", name: "youtube", widget: "string", required: false }
+      - { label: "Booking Email", name: "booking_email", widget: "string", required: false }
+      - { label: "Display Order", name: "order", widget: "number", required: false, value_type: "int" }
 
   - name: "hero"
     label: "Hero"
